@@ -5,6 +5,7 @@ import { StarRating } from "@/components/StarRating/StarRating";
 type CourseProps = Omit<CourseType, "slug">;
 
 export const Course = ({
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
   id,
   name,
   description,

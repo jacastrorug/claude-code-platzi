@@ -153,3 +153,4 @@ cd Backend && make logs
 
 Esta memoria contiene toda la información necesaria para continuar el desarrollo del proyecto Platziflix.
 - Cualquier comando que necesites ejecutar para el Backend debe ser dentro del contenedor de docker API, antes de ejecutarlo certifica que esté funcionando el contenedor y revisa el archivo makefile con los comandos que existen y úsalos
+- Any command that you need to execute for the Backend, it has to be run in the docker API, before you execute any command, check that the container is up and check the @Backend/Makefile to validate the commands available to be used
