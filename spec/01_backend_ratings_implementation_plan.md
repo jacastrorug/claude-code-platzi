@@ -2447,7 +2447,7 @@ pytest app/tests/ -v --lf
 - [x] Actualizar `models/__init__.py` con nuevos imports
 - [x] Verificar imports: `python -c "from app.models import CourseRating"`
 
-### FASE 3 - Service Layer ✓
+### FASE 3 - Service Layer ✅ COMPLETED
 - [x] Agregar imports necesarios en `course_service.py`
 - [x] Implementar `get_course_ratings()`
 - [x] Implementar `add_course_rating()` (upsert logic)
@@ -2457,7 +2457,7 @@ pytest app/tests/ -v --lf
 - [x] Implementar `get_course_rating_stats()` (agregaciones SQL)
 - [x] Actualizar `get_course_by_slug()` para incluir rating stats
 
-### FASE 4 - API Endpoints ✓
+### FASE 4 - API Endpoints ✅ COMPLETED
 - [x] Crear directorio `schemas/`
 - [x] Crear `schemas/rating.py` con Pydantic models
 - [x] Agregar imports en `main.py`
@@ -2470,14 +2470,14 @@ pytest app/tests/ -v --lf
 - [x] Actualizar documentación OpenAPI con tags
 - [x] Probar endpoints en Swagger UI: `http://localhost:8000/docs`
 
-### FASE 5 - Testing ✓
+### FASE 5 - Testing ✅ COMPLETED
 - [x] Crear directorio `tests/` si no existe
 - [x] Crear `test_course_rating_service.py` (unit tests)
 - [x] Crear `test_rating_endpoints.py` (integration tests)
 - [x] Crear `test_rating_db_constraints.py` (DB tests)
 - [x] Ejecutar tests: `pytest app/tests/ -v`
 - [x] Verificar coverage: `pytest --cov=app`
-- [x] Todos los tests pasan ✓ (39 passed, 1 skipped)
+- [x] Todos los tests pasan ✅ (49 passed, 1 skipped)
 
 ---
 

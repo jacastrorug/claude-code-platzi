@@ -1,4 +1,5 @@
 import { renderToString } from "react-dom/server";
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
 import { startTransition } from "react";
 import ClassPage from "./page";
 import { Class } from "@/types";
